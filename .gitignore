@@ -1,0 +1,7 @@
+/build/
+/gateway
+/gateway_epoll
+/edgelink.db
+/edgelink.db-*
+__pycache__/
+*.pyc
